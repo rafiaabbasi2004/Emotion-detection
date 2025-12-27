@@ -4,6 +4,8 @@ from model import EmotionDetector
 from process_image import process_single_image
 from process_video import process_video_file
 
+import utils.transport
+import utils.session
 print("="*70)
 print("🎭 EMOTION DETECTION WEB APPLICATION")
 print("="*70)

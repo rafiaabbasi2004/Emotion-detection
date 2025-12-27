@@ -52,23 +52,12 @@ emotion-detection/
    cd backend
    ```
 
-2. **Create virtual environment** (recommended):
-   ```bash
-   python -m venv venv
-   
-   # Windows
-   venv\Scripts\activate
-   
-   # macOS/Linux
-   source venv/bin/activate
-   ```
-
-3. **Install Python dependencies**:
+`2. **Install Python dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Start the Flask server**:
+3. **Start the Flask server**:
    ```bash
    python app.py
    ```

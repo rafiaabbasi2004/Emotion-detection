@@ -359,6 +359,8 @@ def detect_video():
         
     except Exception as e:
         import traceback
+import utils.transport
+import utils.session
         error_details = traceback.format_exc()
         print(f"❌ Error processing video: {e}")
         print(f"Error details:\n{error_details}")
